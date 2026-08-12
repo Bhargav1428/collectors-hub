@@ -4,15 +4,15 @@ A responsive React web application designed for collectors to discover collectib
 
 ## Live Demo
 
-Add your deployed application URL here.
-
-## Demo Video
-
-Add your demo video URL here.
+https://collectors-hub-vercel.app
 
 ## GitHub Repository
 
-Add your GitHub repository URL here.
+https://github.com/Bhargav1428/collectors-hub
+
+## Demo Video
+
+Coming soon.
 
 ---
 
